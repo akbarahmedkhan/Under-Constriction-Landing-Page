@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon | Under Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;500;700;900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="background-overlay"></div>
+  <main id="app">
+    <div class="content">
+      <div class="badge">Coming Soon</div>
+      <h1 class="glitch-text">Something Big is <span class="gradient-text">Brewing</span></h1>
+      <p class="description">We're working hard to bring you something amazing. Stay tuned!</p>
+
+      <div id="countdown" class="countdown-container">
+        <div class="time-block">
+          <span id="days" class="time-number">00</span>
+          <span class="time-label">Days</span>
+        </div>
+        <div class="time-block">
+          <span id="hours" class="time-number">00</span>
+          <span class="time-label">Hours</span>
+        </div>
+        <div class="time-block">
+          <span id="minutes" class="time-number">00</span>
+          <span class="time-label">Minutes</span>
+        </div>
+        <div class="time-block">
+          <span id="seconds" class="time-number">00</span>
+          <span class="time-label">Seconds</span>
+        </div>
+      </div>
+
+      <form class="subscribe-form" id="subscribe-form">
+        <input type="email" placeholder="Enter your email address" required id="email-input">
+        <button type="submit">Notify Me</button>
+      </form>
+
+      <div class="social-links">
+        <a href="#" class="social-icon">Tw</a>
+        <a href="#" class="social-icon">In</a>
+        <a href="#" class="social-icon">Fb</a>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
